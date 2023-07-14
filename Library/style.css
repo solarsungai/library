@@ -1,0 +1,114 @@
+@font-face {
+  font-family: 'Inter';
+  src: url("fonts/Inter-Regular.ttf");
+  font-weight: 400;
+}
+
+  @font-face {
+    font-family: 'Inter';
+    src: url("fonts/Inter-Bold.ttf");
+    font-weight: 700;
+  }
+
+  @font-face {
+    font-family: 'Forum';
+    src: url("fonts/Forum-Regular.ttf");
+    font-weight: 400;
+  }
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  height: 90px;
+  flex-shrink: 0;
+  background: #0C0C0E;
+}
+
+.header-text {
+  color: #FFF;
+  font-family: Forum;
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 50px;
+  letter-spacing: 0.6px;
+  margin: 20px;
+}
+
+.nav-icon {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.nav {
+  margin-left: auto;
+  margin-right: 88px;
+  margin-top: 20px; 
+  flex-shrink: 0;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  gap: 30px;
+  color: #FFFFFF;
+  list-style: none;
+}
+
+.nav a {
+  color: #FFF;
+  font-family: Inter;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 50px;
+  text-decoration: none;  
+}
+
+.icon-profile {
+  margin-left: auto;
+  margin-right: 20px;
+  margin-top: 31px; 
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+}
+
+.welcome {
+    height: 600px;
+    flex-shrink: 0;
+    background: linear-gradient(180deg, #0C0C0E 0%, #0C0C0E 0.01%, rgba(18, 18, 21, 0.10) 100%);
+  }
+
+.container.background {
+    background: url(./img/books-image.jpg), lightgray 50% / cover no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.welcometext {
+  position: absolute;
+  top: 255px; 
+  left: 40px; 
+  border: 1px solid black; 
+  display: flex;
+  width: 520px;
+  height: 150px;
+  padding: 35px 40px;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  color: #FFFFFF;
+  background: #0C0C0E;
+text-align: center;
+font-family: Forum;
+font-size: 40px;
+font-style: normal;
+font-weight: 400;
+line-height: 50px;
+letter-spacing: 3px;
+text-transform: uppercase;
+}
