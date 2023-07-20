@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Library</title>
+    <title>Brooklyn Public Library</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="assets/favicon.ico">
 </head>
@@ -32,34 +32,203 @@
 
     <main>
         <div class = "container">
-            <section class="About" id="About">
-            <h2 class="h2-text">About</h2>
-            <hr width="50px">
-            <p class="About-text">The Brooklyn Library is a free workspace, a large number of books and a cozy coffee shop inside</p>
-            <p class="thumb">
-            <img src="img/image 1.png" alt="Library visitor photo" width="450" height="560">
-            <img src="img/image 2.png" alt="Library interier photo" width="450" height="560">
-            <img src="img/image 3.png" alt="Library interier photo" width="450" height="560">
-            </p>
+            <section class="About-section" id="About">
+                <h2 class="h2-text">About</h2>
+                <p class="About-text">The Brooklyn Library is a free workspace, a large number of books and a cozy coffee shop inside</p>
+                <div class="about-image-block">
+                    <img src="img/image 1.png" alt="Library visitor photo" width="450" height="560" class="about-image-1">
+                    <img src="img/image 2.png" alt="Library interier photo" width="450" height="560" class="about-image-2">
+                    <img src="img/image 3.png" alt="Library interier photo" width="450" height="560">
+                </div>
+                <div class="about-carousel-block">
+                    <div class="about-image-block-item"></div>
+                    <div class="about-image-block-item"></div>
+                    <div class="about-image-block-item"></div>
+                </div>
            </section>
            <section class="Favorites" id="Favorites">
-            <p>Pick favorites of season</p>
+                <h2 class="h2-text">Favorites</h2>
+                <p class="favorites-text">Pick favorites of season</p>
+                <div class="favorites-radio-block">
+                  <input type="radio" id="favorites-choice-1" name="season" value="Winter"><label for="favorites-choice-1" class="favorites-choice-text">Winter</label>
+                  <input type="radio" id="favorites-choice-2" name="season" value="Spring"><label for="favorites-choice-2" class="favorites-choice-text">Spring</label>
+                  <input type="radio" id="favorites-choice-3" name="season" value="Summer"><label for="favorites-choice-3" class="favorites-choice-text">Summer</label>
+                  <input type="radio" id="favorites-choice-4" name="season" value="Autumn"><label for="favorites-choice-4" class="favorites-choice-text">Autumn</label>
+                </div>
+                <div class="favorites-wrap">
+                    <div class="favorites-item">
+                        <p class="Staff-Picks">Staff Picks</p>
+                        <p class="favorites-items-title-2"><span class="favorites-items-title-1">The Book Eaters</span><br>By Sunyi Dean</p>
+                        <p class="favorites-items-text">An unusual sci-fi story about a book eater woman who tries desperately to save her dangerous mind-eater son from tradition and certain death. Complete with dysfunctional family values, light Sapphic romance, and a strong, complex protagonist. Not for the faint of heart.</p>
+                        <form>
+                            <button name="Buy" class="button-buy">Buy</button>
+                        </form>
+                        <img src="img/favorites-book-image-1.jpg" alt="The book eaters" width="200" height="300" class="favorites-book-image">
+                    </div>
+                    <div class="favorites-item">
+                        <p class="Staff-Picks">Staff Picks</p>
+                        <p class="favorites-items-title-2"><span class="favorites-items-title-1">Cackle</span><br>By Rachel Harrison</p>
+                        <p class="favorites-items-text">Are your Halloween movies of choice The Witches of Eastwick and Practical Magic? Look no further than here - where a woman recovering from a breakup moves to a quaint town in upstate New York and befriends a beautiful witch.</p>
+                        <form>
+                            <button name="Buy" class="button-buy">Buy</button>
+                        </form>
+                        <img src="img/favorites-book-image-2.jpg" alt="Cackle" width="200" height="300" class="favorites-book-image">
+                    </div>
+                </div>
+                <div class="favorites-wrap">
+                    <div class="favorites-item">
+                        <p class="Staff-Picks">Staff Picks</p>
+                        <p class="favorites-items-title-2"><span class="favorites-items-title-1">Dante: Poet of the Secular World</span><br>By Erich Auerbach</p>
+                        <p class="favorites-items-text">Auerbach's engaging book places the 'Comedy' within the tradition of epic, tragedy, and philosophy in general, arguing for Dante's uniqueness as one who raised the individual and his drama of soul into something of divine significance—an inspired introduction to Dante's main themes.</p>
+                        <form>
+                            <button name="Buy" class="button-buy">Buy</button>
+                        </form>
+                        <img src="img/favorites-book-image-3.jpg" alt="Dante: Poet of the Secular World" width="200" height="300" class="favorites-book-image">
+                    </div>
+                    <div class="favorites-item">
+                        <p class="Staff-Picks">Staff Picks</p>
+                        <p class="favorites-items-title-2"><span class="favorites-items-title-1">The Last Queen</span><br>By Clive Irving</p>
+                        <p class="favorites-items-text">A timely and revelatory new biography of Queen Elizabeth (and her family) exploring how the Windsors have evolved and thrived as the modern world has changed around them.</p>
+                        <form>
+                            <button name="Buy" class="button-buy">Buy</button>
+                        </form>
+                        <img src="img/favorites-book-image-4.jpg" alt="The Last Queen" width="200" height="300" class="favorites-book-image">
+                    </div>
+                </div>
            </section>
            <section class="Coffeeshop" id="Coffeeshop">
-            <p>In our library, we have of cozy coffee shop, welcoming in customers with frothy cappuccinos and friendly conversation. 
+                <h2 class="h2-text">Coffee shop</h2>
+                <p class="coffee-text">In our library, we have of cozy coffee shop, welcoming in customers with frothy cappuccinos and friendly conversation. 
                 you can get a favorite book and read in coffee shop. Our barista to cook you best coffee, and also you can try desserts from bakery.</p>
-           </section>
-           <section class="Contacts" id="Contacts">
-            <p>For all Library inquiries:</p>
-           </section>
-           <section class="Librarycard" id="Librarycard">
-            <p>Find your Library card</p>
+            <div class="meniu-wrap">
+                <div class="meniu-part-1">
+                    <div class="meniu-part-logo">Coffee & Tea</div>
+                    <div class="meniu-item-left">
+                        <div class="meniu-item-text-1">Cold Brew Coffee</div>
+                        <div class="line"></div>
+                        <div class="meniu-item-price">$3</div>
+                    </div>
+                    <div class="meniu-item-left">
+                        <div class="meniu-item-text-1">French Press Pot</div>
+                        <div class="line"></div>
+                        <div class="meniu-item-price">$5</div>
+                    </div>
+                    <div class="meniu-item-left">
+                        <div class="meniu-item-text-1">Espresso</div>
+                        <div class="line"></div>
+                        <div class="meniu-item-price">$2</div>
+                    </div>
+                    <div class="meniu-item-left">
+                        <div class="meniu-item-text-1">Cappuccino</div>
+                        <div class="line"></div>
+                        <div class="meniu-item-price">$4</div>
+                    </div>
+                    <div class="meniu-item-left">
+                        <div class="meniu-item-text-1">Hot tea</div>
+                        <div class="line"></div>
+                        <div class="meniu-item-price">$2</div>
+                    </div>
+                    <div class="meniu-item-left">
+                        <div class="meniu-item-text-1">Cold tea</div>
+                        <div class="line"></div>
+                        <div class="meniu-item-price">$2</div>
+                    </div>
+                </div>
+                <div class="meniu-part-2">
+                    <div class="meniu-part-logo">Desserts & Cakes</div>
+                    <div class="meniu-item-right">
+                        <div class="meniu-item-text-2">Forest Gateau</div>
+                        <div class="line"></div>
+                        <div class="meniu-item-price">$16</div>
+                    </div>
+                    <div class="meniu-item-right">
+                        <div class="meniu-item-text-2">Blue Moon</div>
+                        <div class="line"></div>
+                        <div class="meniu-item-price">$16</div>
+                    </div>
+                    <div class="meniu-item-right">
+                        <div class="meniu-item-text-2">Truffle Cake</div>
+                        <div class="line"></div>
+                        <div class="meniu-item-price">$15</div>
+                    </div>
+                    <div class="meniu-item-right">
+                        <div class="meniu-item-text-2">Chocolate Cake</div>
+                        <div class="line"></div>
+                        <div class="meniu-item-price">$18</div>
+                    </div>
+                    <div class="meniu-item-right">
+                        <div class="meniu-item-text-2">Poet's Dream Cake</div>
+                        <div class="line"></div>
+                        <div class="meniu-item-price">$16</div>
+                    </div>
+                    <div class="meniu-item-right">
+                        <div class="meniu-item-text-2">Pineapple Cake</div>
+                        <div class="line"></div>
+                        <div class="meniu-item-price">$14</div>
+                    </div>
+                </div>
+            </div>
+            </section>
+            <section class="Contacts" id="Contacts">
+                <h2 class="h2-text">Our Contacts</h2>
+                <div class="contacts-wrap">
+                    <div class="conacts-info">
+                        <p class="conacts-info-bold">For all Library inquiries:</p>
+                        <p>Please call (617) 730-2370<br>
+                        For TTY service, please call (617) 730-2370<br>
+                        Putterham Library: (617) 730-2385</p>
+                        <p class="conacts-info-bold">Senior Staff</p>
+                        <p>Library Director: <span class="conacts-info-bold">Amanda Hirst</span></p>
+                    </div>
+                <div class="conacts-info-map"></div>
+                </div>
+            </section>
+            <section class="Librarycard" id="Librarycard">
+                <h2 class="h2-text">Digital Library Cards</h2>
+                <div class="librarycard-wrap">
+                    <div class="find-card">
+                        <p class="find-card-logo-text">Find your Library card</p>
+                        <div class="card-body">
+                            <div class="card-body-inside">
+                            <p class="find-card-text">Brooklyn Public Library</p>
+                            <form><input type="text" name="Readers name" class="card-data-text" placeholder="Reader's name"></form>
+                            <form><input type="text" name="Card number" class="card-data-text" placeholder="Card number"></form>
+                            </div> 
+                            <button name="Check the card" class="button-card">Check the card</button> 
+                        </div>
+                    </div>
+                    <div class="get-card">
+                        <p class="get-card-logo-text">Get a reader card</p>
+                        <p class="get-card-text">You will be able to see a reader card after logging into account or you can register a new account</p>
+                        <button name="Sign Up" class="button-get-card">Sign Up</button>
+                        <button name="Log in" class="button-get-card">Log in</button>
+                    </div>
+                </div>
            </section>
         </div>
     </main>
 
     <footer>
-        <div class = "container"></div>
+        <div class="container footer">
+            <div class="footer-block-1">
+                <div class="footer-adress">286 Cadman Plaza, New York, NY 11238, United States</div>
+                <div class="working-hours">Mon - Fri<br>08:00 am - 07:00 pm</div>
+            </div>
+            <div class="footer-block-2">
+                <div class="social-ico-block">
+                    <img src="img/u_twitter-alt.svg" alt="twitter-ico" class="social-ico">
+                    <img src="img/u_instagram.svg" alt="instagram-ico" class="social-ico">
+                    <img src="img/u_facebook-f.svg" alt="facebook-ico" class="social-ico">
+                </div>
+                <div class="working-hours">Sat - Sun<br>10:00 am - 06:00 pm</div>
+            </div>
+            <div class="footer-line"></div>
+            <div class="footer-block-3">
+                <div class="footer-text">2023</div>
+                <div class="footer-text">The Rolling Scopes School</div>
+                <div class="footer-text">Solarsungai</div>
+            </div>
+        </div>
     </footer>
     
 </body>
