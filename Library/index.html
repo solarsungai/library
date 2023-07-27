@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brooklyn Public Library</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/favicon.ico">
+</head>
+<body>
+    <div class = "master-container">
+        <div class = "container">
+            <header class = "header">
+                <h1 class="header-text">Brooklyn Public Library</h1>
+                <div class = "nav-icon">
+                    <nav>
+                        <ul class = "navigation">
+                            <li><a href="#About" class="header-link">About</a></li>
+                            <li><a href="#Favorites" class="header-link">Favorites</a></li>
+                            <li><a href="#Coffeeshop" class="header-link">Coffee shop</a></li>
+                            <li><a href="#Contacts" class="header-link">Contacts</a></li>
+                            <li><a href="#Librarycard" class="header-link">Library Card</a></li>
+                        </ul>
+                    </nav>
+                    <div class = "icon-profile">
+                        <img src="./img/icon_profile.svg" alt="icon_profile">
+                    </div>
+                </div>
+            </header>
+            <div class = "background">
+                <section class="welcome">
+                    <p class="welcometext">WELCOME&nbsp;<br>
+                    TO THE BROOKLYN LIBRARY</p>
+                </section>
+            </div>
+        </div>
+        <main>
+            <div class = "container">
+                <section class="About-section" id="About">
+                    <h2 class="h2-text">About</h2>
+                    <p class="About-text">The Brooklyn Library is a free workspace, a large number of books and a cozy coffee shop inside</p>
+                    <div class="about-image-block">
+                        <img src="img/image_1.png" alt="Library visitor photo" width="450" height="560" class="about-image-1">
+                        <img src="img/image_2.png" alt="Library interier photo" width="450" height="560" class="about-image-2">
+                        <img src="img/image_3.png" alt="Library interier photo" width="450" height="560">
+                    </div>
+                    <div class="about-carousel-block">
+                        <div class="about-carousel-block-item-wrap"><div class="about-carousel-block-item"></div></div>
+                        <div class="about-carousel-block-item-wrap"><div class="about-carousel-block-item"></div></div>
+                        <div class="about-carousel-block-item-wrap"><div class="about-carousel-block-item"></div></div>
+                    </div>
+                </section>
+                <section class="Favorites" id="Favorites">
+                    <h2 class="h2-text">Favorites</h2>
+                    <p class="favorites-text">Pick favorites of season</p>
+                    <div class="favorites-radio-block">
+                        <div class="favorites-choice-item-wrap-1">
+                            <input checked type="radio" id="favorites-choice-1" name="season" value="Winter">
+                            <label for="favorites-choice-1" class="favorites-choice-item">Winter</label>
+                        </div>
+                        <div class="favorites-choice-item-wrap-2">
+                            <input type="radio" id="favorites-choice-2" name="season" value="Spring">
+                            <label for="favorites-choice-2" class="favorites-choice-item">Spring</label>
+                        </div>
+                        <div class="favorites-choice-item-wrap-3">
+                            <input type="radio" id="favorites-choice-3" name="season" value="Summer">
+                            <label for="favorites-choice-3" class="favorites-choice-item">Summer</label>
+                        </div>
+                        <div class="favorites-choice-item-wrap-4">
+                            <input type="radio" id="favorites-choice-4" name="season" value="Autumn">
+                            <label for="favorites-choice-4" class="favorites-choice-item">Autumn</label>
+                        </div>
+                    </div>
+                    <div class="favorites-wrap-1">
+                        <div class="favorites-item">
+                            <p class="Staff-Picks">Staff Picks</p>
+                            <p class="favorites-items-title-2"><span class="favorites-items-title-1">The Book Eaters</span><br>By Sunyi Dean</p>
+                            <p class="favorites-items-text">An unusual sci-fi story about a book eater woman who tries desperately to save her dangerous mind-eater son from tradition and certain death. Complete with dysfunctional family values, light Sapphic romance, and a strong, complex protagonist. Not for the faint of heart.</p>
+                            <form>
+                                <button name="Buy" class="button-buy">Buy</button>
+                            </form>
+                            <img src="img/favorites-book-image-1.jpg" alt="The book eaters" width="200" height="300" class="favorites-book-image">
+                        </div>
+                        <div class="favorites-item">
+                            <p class="Staff-Picks">Staff Picks</p>
+                            <p class="favorites-items-title-2"><span class="favorites-items-title-1">Cackle</span><br>By Rachel Harrison</p>
+                            <p class="favorites-items-text">Are your Halloween movies of choice The Witches of Eastwick and Practical Magic? Look no further than here - where a woman recovering from a breakup moves to a quaint town in upstate New York and befriends a beautiful witch.</p>
+                            <form>
+                                <button name="Buy" class="button-buy">Buy</button>
+                            </form>
+                            <img src="img/favorites-book-image-2.jpg" alt="Cackle" width="200" height="300" class="favorites-book-image">
+                        </div>
+                    </div>
+                    <div class="favorites-wrap-2">
+                        <div class="favorites-item">
+                            <p class="Staff-Picks">Staff Picks</p>
+                            <p class="favorites-items-title-2"><span class="favorites-items-title-1">Dante: Poet of the Secular World</span><br>By Erich Auerbach</p>
+                            <p class="favorites-items-text">Auerbach's engaging book places the 'Comedy' within the tradition of epic, tragedy, and philosophy in general, arguing for Dante's uniqueness as one who raised the individual and his drama of soul into something of divine significance—an inspired introduction to Dante's main themes.</p>
+                            <form>
+                                <button name="Buy" class="button-buy">Buy</button>
+                            </form>
+                            <img src="img/favorites-book-image-3.jpg" alt="Dante: Poet of the Secular World" width="200" height="300" class="favorites-book-image">
+                        </div>
+                        <div class="favorites-item">
+                            <p class="Staff-Picks">Staff Picks</p>
+                            <p class="favorites-items-title-2"><span class="favorites-items-title-1">The Last Queen</span><br>By Clive Irving</p>
+                            <p class="favorites-items-text">A timely and revelatory new biography of Queen Elizabeth (and her family) exploring how the Windsors have evolved and thrived as the modern world has changed around them.</p>
+                            <form>
+                                <button disabled name="Own" class="button-own">Own</button>
+                            </form>
+                            <img src="img/favorites-book-image-4.jpg" alt="The Last Queen" width="200" height="300" class="favorites-book-image">
+                        </div>
+                    </div>
+                    <div class="favorites-item-display-none">
+                        <p class="Staff-Picks">Staff Picks</p>
+                        <p class="favorites-items-title-2"><span class="favorites-items-title-1">The Body</span><br>By Stephen King</p>
+                        <p class="favorites-items-text">Powerful novel that takes you back to a nostalgic time, exploring both the beauty and danger and loss of innocence that is youth.</p>
+                        <form>
+                            <button name="Buy" class="button-buy">Buy</button>
+                        </form>
+                        <img src="img/favorites-book-image-5" alt="The Body" width="200" height="300" class="favorites-book-image">
+                    </div>
+                    <div class="favorites-item-display-none">
+                        <p class="Staff-Picks">Staff Picks</p>
+                        <p class="favorites-items-title-2"><span class="favorites-items-title-1">Carry: A Memoir of Survival on Stolen Land</span><br>By Toni Jenson</p>
+                        <p class="favorites-items-text">This memoir about the author's relationship with gun violence feels both expansive and intimate, resulting in a lyrical indictment of the way things are.</p>
+                        <form>
+                            <button name="Buy" class="button-buy">Buy</button>
+                        </form>
+                        <img src="img/favorites-book-image-6" alt="Carry: A Memoir of Survival on Stolen Land" width="200" height="300" class="favorites-book-image">
+                    </div>
+                    <div class="favorites-item-display-none">
+                        <p class="Staff-Picks">Staff Picks</p>
+                        <p class="favorites-items-title-2"><span class="favorites-items-title-1">Days of Distraction</span><br>By Alexandra Chang</p>
+                        <p class="favorites-items-text">A sardonic view of Silicon Valley culture, a meditation on race, and a journal of displacement and belonging, all in one form-defying package of spare prose.
+                        </p>
+                        <form>
+                            <button name="Buy" class="button-buy">Buy</button>
+                        </form>
+                        <img src="img/favorites-book-image-7" alt="Days of Distraction" width="200" height="300" class="favorites-book-image">
+                    </div>
+                    <div class="favorites-item-display-none">
+                        <p class="Staff-Picks">Staff Picks</p>
+                        <p class="favorites-items-title-2"><span class="favorites-items-title-1">Dominicana</span><br>By Angie Cruz</p>
+                        <p class="favorites-items-text">A fascinating story of a teenage girl who marries a man twice her age with the promise to bring her to America. Her marriage is an opportunity for her family to eventually immigrate. For fans of Isabel Allende and Julia Alvarez.</p>
+                        <form>
+                            <button name="Buy" class="button-buy">Buy</button>
+                        </form>
+                        <img src="img/favorites-book-image-8" alt="Dominicana" width="200" height="300" class="favorites-book-image">
+                    </div>
+                    <div class="favorites-item-display-none">
+                        <p class="Staff-Picks">Staff Picks</p>
+                        <p class="favorites-items-title-2"><span class="favorites-items-title-1">Crude: A Memoir</span><br>By Pablo Fajardo & ​​Sophie Tardy-Joubert</p>
+                        <p class="favorites-items-text">Drawing and color by Damien Roudeau | This book illustrates the struggles of a group of indigenous Ecuadoreans as they try to sue the ChevronTexaco company for damage their oil fields did to the Amazon and her people</p>
+                        <form>
+                            <button name="Buy" class="button-buy">Buy</button>
+                        </form>
+                        <img src="img/favorites-book-image-9" alt="Crude: A Memoir" width="200" height="300" class="favorites-book-image">
+                    </div>
+                    <div class="favorites-item-display-none">
+                        <p class="Staff-Picks">Staff Picks</p>
+                        <p class="favorites-items-title-2"><span class="favorites-items-title-1">Let My People Go Surfing</span><br>By Yvon Chouinard</p>
+                        <p class="favorites-items-text">Chouinard—climber, businessman, environmentalist—shares tales of courage and persistence from his experience of founding and leading Patagonia, Inc. Full title: Let My People Go Surfing: The Education of a Reluctant Businessman, Including 10 More Years of Business Unusual.</p>
+                        <form>
+                            <button name="Buy" class="button-buy">Buy</button>
+                        </form>
+                        <img src="img/favorites-book-image-10" alt="Let My People Go Surfing" width="200" height="300" class="favorites-book-image">
+                    </div>
+                    <div class="favorites-item-display-none">
+                        <p class="Staff-Picks">Staff Picks</p>
+                        <p class="favorites-items-title-2"><span class="favorites-items-title-1">The Octopus Museum: Poems</span><br>By Brenda Shaughnessy</p>
+                        <p class="favorites-items-text">This collection of bold and scathingly beautiful feminist poems imagines what comes after our current age of environmental destruction, racism, sexism, and divisive politics.</p>
+                        <form>
+                            <button name="Buy" class="button-buy">Buy</button>
+                        </form>
+                        <img src="img/favorites-book-image-11" alt="The Octopus Museum: Poems" width="200" height="300" class="favorites-book-image">
+                    </div>
+                    <div class="favorites-item-display-none">
+                        <p class="Staff-Picks">Staff Picks</p>
+                        <p class="favorites-items-title-2"><span class="favorites-items-title-1">Shark Dialogues: A Novel</span><br>By Kiana Davenport</p>
+                        <p class="favorites-items-text">An epic saga of seven generations of one family encompasses the tumultuous history of Hawaii as a Hawaiian woman gathers her four granddaughters together in an erotic tale of villains and dreamers, queens and revolutionaries, lepers and healers.</p>
+                        <form>
+                            <button name="Buy" class="button-buy">Buy</button>
+                        </form>
+                        <img src="img/favorites-book-image-12" alt="Shark Dialogues: A Novel" width="200" height="300" class="favorites-book-image">
+                    </div>
+                </section>
+                <section class="Coffeeshop" id="Coffeeshop">
+                    <h2 class="h2-text">Coffee shop</h2>
+                    <p class="coffee-text">In our library, we have of cozy coffee shop, welcoming in customers with frothy cappuccinos and friendly conversation. 
+                    you can get a favorite book and read in coffee shop. Our barista to cook you best coffee, and also you can try desserts from bakery.</p>
+                    <div class="meniu-wrap">
+                        <div class="meniu-part-1">
+                            <div class="meniu-part-logo">Coffee & Tea</div>
+                            <div class="meniu-item-left">
+                                <div class="meniu-item-text-1">Cold Brew Coffee</div>
+                                <div class="line"></div>
+                                <div class="meniu-item-price">$3</div>
+                            </div>
+                            <div class="meniu-item-left">
+                                <div class="meniu-item-text-1">French Press Pot</div>
+                                <div class="line"></div>
+                                <div class="meniu-item-price">$5</div>
+                            </div>
+                            <div class="meniu-item-left">
+                                <div class="meniu-item-text-1">Espresso</div>
+                                <div class="line"></div>
+                                <div class="meniu-item-price">$2</div>
+                            </div>
+                            <div class="meniu-item-left">
+                                <div class="meniu-item-text-1">Cappuccino</div>
+                                <div class="line"></div>
+                                <div class="meniu-item-price">$4</div>
+                            </div>
+                            <div class="meniu-item-left">
+                                <div class="meniu-item-text-1">Hot tea</div>
+                                <div class="line"></div>
+                                <div class="meniu-item-price">$2</div>
+                            </div>
+                            <div class="meniu-item-left">
+                                <div class="meniu-item-text-1">Cold tea</div>
+                                <div class="line"></div>
+                                <div class="meniu-item-price">$2</div>
+                            </div>
+                        </div>
+                        <div class="meniu-part-2">
+                            <div class="meniu-part-logo">Desserts & Cakes</div>
+                            <div class="meniu-item-right">
+                                <div class="meniu-item-text-2">Forest Gateau</div>
+                                <div class="line"></div>
+                                <div class="meniu-item-price">$16</div>
+                            </div>
+                            <div class="meniu-item-right">
+                                <div class="meniu-item-text-2">Blue Moon</div>
+                                <div class="line"></div>
+                                <div class="meniu-item-price">$16</div>
+                            </div>
+                            <div class="meniu-item-right">
+                                <div class="meniu-item-text-2">Truffle Cake</div>
+                                <div class="line"></div>
+                                <div class="meniu-item-price">$15</div>
+                            </div>
+                            <div class="meniu-item-right">
+                                <div class="meniu-item-text-2">Chocolate Cake</div>
+                                <div class="line"></div>
+                                <div class="meniu-item-price">$18</div>
+                            </div>
+                            <div class="meniu-item-right">
+                                <div class="meniu-item-text-2">Poet's Dream Cake</div>
+                                <div class="line"></div>
+                                <div class="meniu-item-price">$16</div>
+                            </div>
+                            <div class="meniu-item-right">
+                                <div class="meniu-item-text-2">Pineapple Cake</div>
+                                <div class="line"></div>
+                                <div class="meniu-item-price">$14</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="Contacts" id="Contacts">
+                    <h2 class="h2-text">Our Contacts</h2>
+                    <div class="contacts-wrap">
+                        <div class="conacts-info">
+                            <p class="conacts-info-bold">For all Library inquiries:</p>
+                            <p class="conacts-text-1">Please call <a class="conacts-href" href="tel:(617) 730-2370">(617) 730-2370</a></p>
+                            <p class="conacts-text-2">For TTY service, please call <a class="conacts-href" href="tel:(617) 730-2370">(617) 730-2370</a></p>
+                            <p class="conacts-text-3">Putterham Library: <a class="conacts-href" href="tel:(617) 730-2385">(617) 730-2385</a></p>
+                            <p class="conacts-info-bold">Senior Staff</p>
+                            <p class="conacts-text-4">Library Director: <a class="conacts-info-bold" href="mailto:AmandaHirst@gmail.com">Amanda Hirst</a></p>
+                        </div>
+                        <div class="conacts-info-map"></div>
+                    </div>
+                </section>
+                <section class="Librarycard" id="Librarycard">
+                    <h2 class="h2-text">Digital Library Cards</h2>
+                    <div class="librarycard-wrap">
+                        <div class="find-card">
+                            <p class="find-card-logo-text">Find your Library card</p>
+                            <div class="card-body">
+                                <div class="card-body-inside">
+                                <p class="find-card-text">Brooklyn Public Library</p>
+                                <form><input type="text" name="Readers name" class="card-data-text" placeholder="Reader's name"></form>
+                                <form><input type="text" name="Card number" class="card-data-text" placeholder="Card number"></form>
+                                </div> 
+                                <button name="Check the card" class="button-card">Check the card</button> 
+                            </div>
+                        </div>
+                        <div class="get-card">
+                            <p class="get-card-logo-text">Get a reader card</p>
+                            <p class="get-card-text">You will be able to see a reader card after logging into account or you can register a new account</p>
+                            <button name="Sign Up" class="button-get-card">Sign Up</button>
+                            <button name="Log in" class="button-get-card">Log in</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <footer>
+            <div class="container footer">
+                <div class="footer-block-1">
+                    <div class="footer-adress"><a class = "footer-adress-href" href="https://www.google.com/maps/place/286+Cadman+Plaza+W,+Brooklyn,+NY+11201,+%D0%A1%D0%A8%D0%90/">286 Cadman Plaza, New York, NY 11238, United States</a></div>
+                    <div class="working-hours">Mon - Fri<br>08:00 am - 07:00 pm</div>
+                </div>
+                <div class="footer-block-2">
+                    <ul class = "social-ico-block">
+                        <li><a href="https://twitter.com/BKLYNlibrary"><img src="img/u_twitter-alt.svg" alt="twitter-ico" class="social-ico"></a></li>
+                        <li><a href="https://www.instagram.com/bklynlibrary"><img src="img/u_instagram.svg" alt="instagram-ico" class="social-ico"></a></li>
+                        <li><a href="https://www.facebook.com/BrooklynPublicLibrary/"><img src="img/u_facebook-f.svg" alt="facebook-ico" class="social-ico"></a></li>
+                    </ul>
+                    <div class="working-hours">Sat - Sun<br>10:00 am - 06:00 pm</div>
+                </div>
+                <div class="footer-line"></div>
+                <div class="footer-block-3">
+                    <div class="footer-text">2023</div>
+                    <div class="footer-text-rolling"><a href="https://rs.school/js-stage0/">The Rolling Scopes School</a></div>
+                    <div><a class="footer-text-username" href="https://github.com/solarsungai">Solarsungai</a></div>
+                </div>
+            </div>
+        </footer>
+    <div>
+<script src="index.js"></script>
+</body>
+</html>
