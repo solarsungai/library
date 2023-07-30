@@ -16,7 +16,7 @@
     font-weight: 400;
 }
   
-h1, h2, p, input {
+h1, h2, p, input, body {
   margin:0;
   padding:0;
 }
@@ -436,7 +436,8 @@ button {
 .button-buy:hover,
 .button-buy:focus,
 .button-buy:active {
-  color: #BB945F;
+  color: #0C0C0E;
+  background: #BB945F;
   border: 1px solid #BB945F;
   transition: 0.3s all linear;
   cursor:pointer;
@@ -735,7 +736,8 @@ margin-top: 40px;
 .button-card:hover,
 .button-card:focus,
 .button-card:active {
-  color: #BB945F;
+  color: #0C0C0E;
+  background: #BB945F;
   border: 1px solid #BB945F;
   transition: 0.2s all linear;
   cursor:pointer;
@@ -794,7 +796,8 @@ button.button-get-card {
 .button-get-card:hover,
 .button-get-card:focus,
 .button-get-card:active {
-  color: #BB945F;
+  color: #0C0C0E;
+  background: #BB945F;
   border: 1px solid #BB945F;
   transition: 0.3s all linear;
   cursor:pointer;
