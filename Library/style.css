@@ -29,11 +29,6 @@ html {
   scroll-behavior: smooth;
 }
 
-.master-container {
-  margin: 0 auto;
-  background-color: #ffffff;
-}
-
 .container {
   width: 1440px;
   margin: 0 auto;
@@ -418,7 +413,7 @@ button {
   border: 1px solid #0C0C0E;
   border-radius: 2px;
   background: #ffffff;
-  padding: 9px 27px;
+  padding: 7px 24px;
 }
 
 .button-buy {
