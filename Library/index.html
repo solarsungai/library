@@ -8,9 +8,9 @@
     <link rel="icon" href="img/favicon.ico">
 </head>
 <body>
-    <div class = "container">
+    <div class = "container-header">
         <header class = "header">
-            <h1 class="header-text">Brooklyn Public Library</h1>
+            <h1 class = "header-text">Brooklyn Public Library</h1>
             <div class = "nav-icon">
                 <nav>
                     <ul class = "navigation">
@@ -23,6 +23,15 @@
                 </nav>
                 <div class = "icon-profile">
                     <img src="./img/icon_profile.svg" alt="icon_profile">
+                </div>
+                <div class = "burger-meniu burger">
+                    <span class="burger-line burger-line-1"></span>
+                    <span class="burger-line burger-line-2"></span>
+                    <span class="burger-line burger-line-3"></span>
+                </div>
+                <div class = "burger-close">
+                    <span class="burger-close-line burger-close-line-1"></span>
+                    <span class="burger-close-line burger-close-line-2"></span>
                 </div>
             </div>
         </header>
@@ -41,9 +50,16 @@
                 <div class="about-image-block">
                     <img src="img/image_1.png" alt="Library visitor photo" width="450" height="560" class="about-image-1">
                     <img src="img/image_2.png" alt="Library interier photo" width="450" height="560" class="about-image-2">
-                    <img src="img/image_3.png" alt="Library interier photo" width="450" height="560">
+                    <img src="img/image_3.png" alt="Library interier photo" width="450" height="560" class="about-image-3">
                 </div>
                 <div class="about-carousel-block">
+                    <div class="about-carousel-block-item-wrap"><div class="about-carousel-block-item"></div></div>
+                    <div class="about-carousel-block-item-wrap"><div class="about-carousel-block-item"></div></div>
+                    <div class="about-carousel-block-item-wrap"><div class="about-carousel-block-item"></div></div>
+                </div>
+                <div class="about-carousel-block-2">
+                    <div class="about-carousel-block-item-wrap"><div class="about-carousel-block-item"></div></div>
+                    <div class="about-carousel-block-item-wrap"><div class="about-carousel-block-item"></div></div>
                     <div class="about-carousel-block-item-wrap"><div class="about-carousel-block-item"></div></div>
                     <div class="about-carousel-block-item-wrap"><div class="about-carousel-block-item"></div></div>
                     <div class="about-carousel-block-item-wrap"><div class="about-carousel-block-item"></div></div>
@@ -187,7 +203,7 @@
             <section class="Coffeeshop" id="Coffeeshop">
                 <h2 class="h2-text">Coffee shop</h2>
                 <p class="coffee-text">In our library, we have of cozy coffee shop, welcoming in customers with frothy cappuccinos and friendly conversation. 
-                you can get a favorite book and read in coffee shop. Our barista to cook you best coffee, and also you can try desserts from bakery.</p>
+                You can get a favorite book and read in coffee shop. Our barista to cook you best coffee, and also you can try desserts from bakery.</p>
                 <div class="meniu-wrap">
                     <div class="meniu-part-1">
                         <div class="meniu-part-logo">Coffee & Tea</div>
@@ -288,8 +304,10 @@
                     <div class="get-card">
                         <p class="get-card-logo-text">Get a reader card</p>
                         <p class="get-card-text">You will be able to see a reader card after logging into account or you can register a new account</p>
-                        <button name="Sign Up" class="button-get-card">Sign Up</button>
-                        <button name="Log in" class="button-get-card">Log in</button>
+                        <div class="buttons-get-card-wrap">
+                            <button name="Sign Up" class="button-get-card">Sign Up</button>
+                            <button name="Log in" class="button-get-card">Log in</button>
+                        </div>
                     </div>
                 </div>
             </section>
