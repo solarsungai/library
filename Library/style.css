@@ -15,7 +15,7 @@
     src: url("fonts/Forum-Regular.ttf");
     font-weight: 400;
 }
-  
+
 h1, h2, p, input, body {
   margin:0;
   padding:0;
@@ -30,18 +30,28 @@ html {
 }
 
 .container {
-  width: 1440px;
-  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  max-width: 1440px;
   background-color: #ffffff;
+  margin: 0 auto;
 }
 
   /* Header section styles */
+  
+.container-header {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  max-width: 1440px;
+  margin: 0 auto;
+}
 
 .header {
   display: flex;
   justify-content: space-between;
   height: 90px;
-  flex-shrink: 0;
   background: #0C0C0E;
 }
 
@@ -85,15 +95,46 @@ html {
 }
 
 .header-link:hover {
-text-decoration: underline;
-text-decoration-color: #ffffff;
-text-underline-offset: 20px;
-cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: #ffffff;
+  text-underline-offset: 20px;
+  cursor: pointer;
 }
 
 .header-link:active,
 .header-link:focus {
   opacity: 0.7; 
+}
+
+.burger-meniu {
+  display: none;
+  position: relative;
+  width: 45px;
+  height: 20px;
+  margin-top: 35px;
+  margin-right: 20px;
+}
+
+.burger-line {
+  display: block;
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #FFFFFF;
+}
+
+.burger-line-1 {
+  top: 0;
+}
+
+.burger-line-1 {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.burger-line-3 {
+  bottom: 0;
 }
 
 .icon-profile {
@@ -105,9 +146,9 @@ cursor: pointer;
 }
 
 .welcome {
+  position: relative;
   height: 600px;
   background: linear-gradient(180deg, #0C0C0E 0%, #0C0C0E 0.01%, rgba(18, 18, 21, 0.10) 100%);
-  position: relative;
 }
 
 .background {
@@ -123,9 +164,6 @@ cursor: pointer;
   width: 520px;
   height: 150px;
   padding: 35px 40px;
-  justify-content: center;
-  align-items: center;
-  flex-shrink: 0;
   color: #FFFFFF;
   background: #0C0C0E;
   text-align: center;
@@ -142,6 +180,10 @@ cursor: pointer;
 
 .About-section {
   margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  flex-wrap: wrap;
 }
 
 .h2-text {
@@ -166,6 +208,8 @@ cursor: pointer;
 }
 
 .About-text {
+  width: 95%;
+  margin: 0 auto;
   margin-top: 40px;
   color: #000;
   text-align: center;
@@ -178,20 +222,20 @@ cursor: pointer;
 
 .about-image-block {
   display: flex;
-  justify-content: center;
+  justify-content: space-around;
   margin-top: 20px;
-}
-
-.about-image-1 {
-  padding-right: 25px;
-}
-
-.about-image-2 {
-  padding-right: 25px;
+  gap: 25px;
+  flex-wrap: wrap;
 }
 
 .about-carousel-block {
   display: flex;
+  justify-content: center;
+  padding-top: 35px;
+}
+
+.about-carousel-block-2 {
+  display: none;
   justify-content: center;
   padding-top: 35px;
 }
@@ -250,9 +294,10 @@ cursor: pointer;
 }
 
 .favorites-radio-block {
-  padding-left: 15px;
   margin-top: 40px;
+  margin-left: 20px;
   display: flex;
+  justify-content: flex-start;
   align-items: center;
 }
 
@@ -280,35 +325,34 @@ input:checked {
   outline: 2px solid #000000;
 }
 
+input:hover, input:focus {
+  cursor: pointer;
+}
+
 .favorites-choice-item {
+  padding-left: 15px;
+  padding-right: 70px;
   color: #000;
   font-family: Inter;
   font-size: 20px;
   font-style: normal;
   font-weight: 400;
   line-height: normal;
-  padding-left: 15px;
 }
 
 .favorites-choice-item-wrap-1 {
-  margin-left: 5px;
-  width: 195px;
   height: 30px;
 }
 
 .favorites-choice-item-wrap-2 {
-  width: 190px;
   height: 30px;
 }
 
 .favorites-choice-item-wrap-3 {
-  width: 185px;
   height: 30px;
 }
 
 .favorites-choice-item-wrap-4 {
-  margin-left: 20px;
-  width: 195px;
   height: 30px;
 }
 
@@ -318,6 +362,7 @@ input:checked {
   margin-right: 20px;
   display: flex;
   justify-content: space-between;
+  flex-wrap: wrap;
 }
 
 .favorites-wrap-2 {
@@ -325,6 +370,7 @@ input:checked {
   margin-right: 20px;
   display: flex;
   justify-content: space-between;
+  flex-wrap: wrap;
 }
 
 .favorites-item {
@@ -461,9 +507,11 @@ button {
 
 .Coffeeshop {
   margin-top: 20px;
-  margin-right: 20px;
-  margin-left: 20px;
   margin-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  margin-left: 20px;
+  margin-right: 20px;
 }
 
 .coffee-text {
@@ -480,8 +528,9 @@ button {
 }
 
 .meniu-wrap {
-display: flex;
-justify-content: space-between;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
 }
 
 .meniu-part-1 {
@@ -586,8 +635,8 @@ justify-content: space-between;
   margin-top: 40px;
   display: flex;
   justify-content: space-between;
+  flex-wrap: wrap;
   align-items: flex-start;
-  gap: 198px;
 }
 
 .conacts-info {
@@ -638,7 +687,6 @@ justify-content: space-between;
 
 .Librarycard {
   margin-top: 60px;
-  margin-right: 20px;
   margin-left: 20px;
   margin-bottom: 40px;
 }
@@ -646,6 +694,7 @@ justify-content: space-between;
 .librarycard-wrap {
   display: flex;
   justify-content: space-between;
+  flex-wrap: wrap;
 }
 
 .find-card-logo-text {
@@ -740,6 +789,7 @@ margin-top: 40px;
 
 .get-card {
   margin-top: 40px;
+  margin-right: 20px;
   text-align: right;
 }
 
@@ -803,15 +853,14 @@ button.button-get-card {
 .footer {
   height: 250px;
   background: #0C0C0E;
+  margin: 0 auto;
 }
 
 .footer-block-1 {
   display: flex;
-  height: 30px;
-  justify-content: center;
+  justify-content: space-between;
   align-items: flex-start;
-  gap: 1022px;
-  flex-shrink: 0;
+  height: 30px;
   padding: 20px 20px 0;
 }
 
@@ -837,17 +886,15 @@ button.button-get-card {
   font-size: 15px;
   font-style: normal;
   font-weight: 400;
-  line-height: 20px; /* 133.333% */
+  line-height: 20px; 
 }
 
 .footer-block-2 {
   display: flex;
   height: 40px;
-  justify-content: center;
+  justify-content: space-between;
   align-items: center;
-  gap: 1147px;
   padding: 20px 20px 0;
-  margin-bottom: 30px;
 }
 
 ul, li {
@@ -879,15 +926,18 @@ ul, li {
 .footer-line {
   content: "";
   display: block;
-  margin: auto;
-  width: 1400px;
+  width: 95%;
+  max-width: 1400px;
   border-bottom: 1px solid #FFFFFF;
+  margin-left: 20px;
+  margin-top: 30px;
 }
 
 .footer-block-3 {
   display: flex;
   justify-content: space-between;
-  padding: 44px 20px 0;
+  align-items: center;
+  margin-top: 44px;
 }
 
 .footer-text {
@@ -899,6 +949,7 @@ ul, li {
   font-weight: 400;
   line-height: 20px; /* 100% */
   letter-spacing: 2px;
+  margin-left: 20px;
 }
 
 .footer-text-username {
@@ -910,6 +961,7 @@ ul, li {
   font-weight: 400;
   line-height: 20px; /* 100% */
   letter-spacing: 2px;
+  margin-right: 20px;
 }
 
 .footer-text-username:hover {
@@ -923,7 +975,6 @@ ul, li {
 }
 
 .footer-text-rolling {
-  margin-left: 75px;
   color: #FFF;
   text-align: center;
   font-family: Inter;
@@ -946,4 +997,299 @@ ul, li {
 .footer-text-rolling a:active,
 .footer-text-rolling a:focus {
   opacity: 0.7; 
+}
+
+/* Media requests */
+
+@media screen and (max-width: 1400px) {
+  .about-image-3 {
+    display: none;
+  }
+
+  .about-image-block {
+    justify-content: center;
+  }
+}
+
+@media screen and (max-width: 1245px) {
+  .favorites-text {
+    margin-left: 5%;
+  }
+
+  .favorites-radio-block {
+    justify-content: space-around;
+  }
+
+  .favorites-wrap-1,
+  .favorites-wrap-2 {
+    justify-content: center;
+  }
+
+  .contacts-wrap {
+    flex-direction: column;
+    gap: 100px;
+  }
+
+  .conacts-info-map {
+    align-self: center;
+  }
+
+  .librarycard-wrap {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .get-card,
+  .get-card-text {
+    text-align: center;
+  }
+
+  .button-get-card {
+    margin-left: 0;
+  }
+
+  .button-get-card:last-child {
+    margin-left: 25px;
+  }
+}
+
+@media screen and (max-width: 1100px) {
+  .favorites-text {
+    margin-left: 20px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  body, html {
+    overflow-x: hidden;
+  }
+  
+  .icon-profile {
+    margin-right: 40px;
+  }
+
+  .burger-meniu {
+    display: block;
+  }
+
+  .navigation {
+    position: absolute;
+    top: 90px;
+    right: -322px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    box-sizing: border-box;
+    width: 332px;
+    height: 480px;
+    margin: 0;
+    padding: 0;
+    padding-bottom: 90px;
+    background: #0C0C0E;
+    display: none;
+  }
+
+  .burger-close {
+    display: none;
+    position: relative;
+    width: 45px;
+    height: 45px;
+    margin-top: 25px;
+    margin-right: 27px;
+    z-index: 11;
+  }
+
+  .burger-close-line {
+    display: block;
+    position: absolute;
+    height: 2px;
+    width: 100%;
+    background-color: #FFFFFF;
+    top: 50%;
+  }
+
+  .burger-close-line-1 {
+    transform: translateY(-50%) rotate(45deg);
+  }
+
+  .burger-close-line-2 {
+    transform: translateY(-50%) rotate(-45deg);
+  }
+
+  .navigation_active {
+    right: 0;
+    transition: .5s all linear;
+    display: block;
+  }
+
+  .burger-close_active {
+    display: block;
+  }
+
+  .burger-meniu_noactive {
+    display: none;
+  }
+
+  .icon-profile_meniuactive {
+    margin-right: 33px;
+  }
+}
+
+@media screen and (max-width: 964px) {
+  .meniu-wrap {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .meniu-part-2 {
+    align-self: flex-end;
+    margin-right: -12px;
+  }
+
+  .favorites-choice-item {
+    padding-right: 30px;
+  }
+}
+
+@media screen and (max-width: 785px) {
+  .about-image-2,
+  .about-image-3 {
+    display: none;
+  }
+
+  .about-carousel-block {
+    display: none;
+  }
+
+  .about-carousel-block-2 {
+    display: flex;
+    padding-top: 20px;
+  }
+
+  .favorites-text {
+    margin-left: 0px;
+  }
+
+  .favorites-wrap-1,
+  .favorites-wrap-2 {
+    margin-left: 20px;
+    margin-right: 10px;
+  }
+
+  .favorites-radio-block {
+    margin-left: -10px;
+    margin-right: -10px;
+  }
+
+  .favorites-item {
+    height: 554px;
+  }
+
+  .favorites-wrap-1,
+  .favorites-wrap-2 {
+    margin-left: 7px;
+  }
+
+  .Coffeeshop .h2-text, 
+  .coffee-text {
+    margin-left: 5px;
+  }
+
+  .meniu-part-2 {
+    margin-right: 0;
+  }
+  
+  .Contacts {
+    margin-top: 20px;
+  }
+
+  .Contacts .h2-text {
+    margin-left: 0;
+  }
+
+  .conacts-info-map {
+    margin-left: 10px;
+  }
+
+  .Librarycard {
+    margin-top: 20px;
+    margin-left: 10px;
+  }
+
+  .Librarycard .h2-text {
+    margin-left: -2px;
+  }
+
+  .find-card {
+    margin-left: -5px;
+  }
+
+  .card-body-inside {
+    margin-top: -7px;
+  }
+
+  .get-card {
+    margin-top: 20px;
+    margin-left: 12px;
+  }
+
+  .get-card-text {
+    width: 78%;
+    margin: 0 auto;
+    margin-top: 40px;
+    font-size: 20px;
+    line-height: 40px; /* 200% */
+    letter-spacing: 0.4px;
+  }
+
+  .buttons-get-card-wrap {
+    margin-top: 5px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .footer-block-1,
+  .footer-block-2 {
+    margin-right: 10px;
+    padding: 20px 10px 0 20px;
+  }
+
+  .footer-block-3 {
+    margin: 0;
+    margin-top: 45px;
+    padding: 0;
+  }
+
+  .footer-text-rolling {
+    padding-left: 20px;
+  }
+}
+
+@media screen and (max-width: 765px) {
+body, html {
+  overflow-x: hidden;
+}
+
+.conacts-info-map {
+  margin-left: 0;
+  width: 600px;
+  height: 357px;
+}
+}
+
+@media screen and (max-width: 640px) {
+  .favorites-radio-block {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .Coffeeshop .h2-text, 
+  .coffee-text {
+    margin-left: 0;
+  }
+
+  .Librarycard {
+    margin-left: 0;
+  }
 }
