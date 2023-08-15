@@ -1078,7 +1078,7 @@ ul, li {
   }
 
   .navigation {
-    position: absolute;
+    position: fixed;
     top: 90px;
     flex-direction: column;
     align-items: center;
@@ -1124,7 +1124,7 @@ ul, li {
 
   .navigation_active {
     display: flex;
-    transform: translateX(-64%);
+    transform: translateX(-60%);
   }
 
   .burger-close_active {
